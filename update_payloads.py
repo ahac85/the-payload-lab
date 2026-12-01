@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 FILE = "payloads.json"
 
 
-def get_latest_release(repo_url):
+def get_latest_release(repo_url, asset_name):
     parts = urlparse(repo_url).path.strip("/").split("/")
 
     if len(parts) < 2:
@@ -30,9 +30,16 @@ def get_latest_release(repo_url):
     with urllib.request.urlopen(request, timeout=20) as response:
         releases = json.loads(response.read())
 
+    # Stable releases only. Ignore drafts and pre-releases.
     releases = [
-        r for r in releases
-        if not r.get("draft") and r.get("published_at")
+        release for release in releases
+        if not release.get("draft")
+        and not release.get("prerelease")
+        and release.get("published_at")
+        and any(
+            asset["name"] == asset_name
+            for asset in release.get("assets", [])
+        )
     ]
 
     if not releases:
@@ -40,7 +47,7 @@ def get_latest_release(repo_url):
 
     return max(
         releases,
-        key=lambda r: r["published_at"]
+        key=lambda release: release["published_at"]
     )
 
 
@@ -52,41 +59,31 @@ def main():
 
     for payload in data.get("payloads", []):
         try:
-            release = get_latest_release(payload.get("source", ""))
+            source = payload.get("source", "")
+            download_url = payload.get("url", "")
+
+            asset_name = urlparse(download_url).path.split("/")[-1]
+
+            release = get_latest_release(source, asset_name)
 
             if not release:
-                print(f"No releases found: {payload['name']}")
-                continue
-
-            asset_name = urlparse(
-                payload.get("url", "")
-            ).path.split("/")[-1]
-
-            assets = release.get("assets", [])
-
-            matching_asset = next(
-                (a for a in assets if a["name"] == asset_name),
-                None
-            )
-
-            if not matching_asset:
-                print(
-                    f"Asset not found for {payload['name']}: "
-                    f"{asset_name}"
-                )
+                print(f"No stable release found: {payload['name']}")
                 continue
 
             new_version = release["tag_name"]
             new_date = release["published_at"][:10]
 
+            # Update version.
             if payload.get("version") != new_version:
                 payload["version"] = new_version
                 changed = True
 
+            # Update release date.
             if payload.get("last_update") != new_date:
                 payload["last_update"] = new_date
                 changed = True
 
+            # Generate versioned installation filename.
             extension = "." + asset_name.rsplit(".", 1)[-1]
 
             versioned_filename = (
