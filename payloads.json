@@ -1,0 +1,30 @@
+
+{
+  "name": "The Payload Lab (PS5)",
+  "payloads": [
+    {
+      "id": "vi-patch",
+      "name": "VI-Patch (GTA VI)",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/latest/download/vi-patch.elf",
+      "source": "https://github.com/ZiZc3/VI-Patch",
+      "details_url": "https://github.com/ZiZc3/VI-Patch",
+      "author": "ZiZc3",
+      "description": "GTA VI PS5 payload",
+      "version": "latest",
+      "category": "Game Patches"
+    },
+    {
+      "id": "kstuff-ng",
+      "name": "Kstuff-NG",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/latest/download/kstuff.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng",
+      "details_url": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "author": "EchoStretch",
+      "description": "Kstuff-NG PS5 payload",
+      "version": "latest",
+      "category": "Kernel Exploit"
+    }
+  ]
+}
