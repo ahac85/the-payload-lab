@@ -1,3 +1,4 @@
+
 {
   "name": "The Payload Lab (PS5)",
   "payloads": [
@@ -10,21 +11,19 @@
       "details_url": "https://github.com/ZiZc3/VI-Patch",
       "author": "ZiZc3",
       "description": "GTA VI PS5 payload",
-      "version": "v1.9",
-      "category": "Game Patches",
-      "last_update": "2026-12-01"
+      "version": "latest",
+      "category": "Game Patches"
     },
     {
       "id": "kstuff-ng",
       "name": "Kstuff-NG",
-      "filename": "kstuff-v1.01.elf",
+      "filename": "kstuff.elf",
       "url": "https://github.com/EchoStretch/kstuff-ng/releases/latest/download/kstuff.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng",
       "details_url": "https://github.com/EchoStretch/kstuff-ng/blob/main/README.md",
       "author": "EchoStretch",
       "description": "PS5 Kstuff-NG payload",
-      "version": "v1.00",
-      "last_update": "2026-11-30",
+      "version": "latest",
       "category": "System"
     }
   ]
