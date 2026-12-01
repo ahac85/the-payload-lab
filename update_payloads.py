@@ -5,15 +5,13 @@ from urllib.parse import urlparse
 FILE = "payloads.json"
 
 
-def get_latest_release(repo_url, asset_name):
+def get_latest_release(repo_url, asset_name=None, asset_prefix=None, asset_suffix=None):
     parts = urlparse(repo_url).path.strip("/").split("/")
-
     if len(parts) < 2:
         return None, None
 
     owner, repo = parts[0], parts[1].removesuffix(".git")
     api = f"https://api.github.com/repos/{owner}/{repo}/releases?per_page=100"
-
     request = urllib.request.Request(
         api,
         headers={
@@ -25,13 +23,17 @@ def get_latest_release(repo_url, asset_name):
     with urllib.request.urlopen(request, timeout=20) as response:
         releases = json.loads(response.read())
 
-    # Stable releases only; require the exact ELF asset.
     candidates = []
     for release in releases:
         if release.get("draft") or release.get("prerelease") or not release.get("published_at"):
             continue
         for asset in release.get("assets", []):
-            if asset.get("name") == asset_name:
+            name = asset.get("name", "")
+            matches = (
+                name == asset_name if asset_name else
+                name.startswith(asset_prefix or "") and name.endswith(asset_suffix or "")
+            )
+            if matches:
                 candidates.append((release, asset))
                 break
 
@@ -51,39 +53,41 @@ def main():
         try:
             source = payload.get("source", "")
             asset_name = payload.get("asset_name")
+            asset_prefix = payload.get("asset_prefix")
+            asset_suffix = payload.get("asset_suffix")
 
-            if not asset_name:
+            if not asset_name and not asset_prefix:
                 asset_name = urlparse(payload.get("url", "")).path.split("/")[-1]
 
-            release, asset = get_latest_release(source, asset_name)
+            release, asset = get_latest_release(
+                source, asset_name, asset_prefix, asset_suffix
+            )
 
             if not release:
-                print(f"No stable release with asset '{asset_name}': {payload['name']}")
+                print(f"No stable release asset found: {payload['name']}")
                 continue
 
             new_version = release["tag_name"]
             new_date = release["published_at"][:10]
+            new_asset_name = asset["name"]
             new_url = asset["browser_download_url"]
 
-            if payload.get("version") != new_version:
-                payload["version"] = new_version
+            for key, value in (
+                ("version", new_version),
+                ("last_update", new_date),
+                ("url", new_url),
+                ("filename", new_asset_name),
+            ):
+                if payload.get(key) != value:
+                    payload[key] = value
+                    changed = True
+
+            # Store the actual asset name for exact-match payloads.
+            if asset_prefix and payload.get("asset_name") is not None:
+                payload.pop("asset_name", None)
                 changed = True
 
-            if payload.get("last_update") != new_date:
-                payload["last_update"] = new_date
-                changed = True
-
-            # Follow the exact asset URL from the latest stable release.
-            if payload.get("url") != new_url:
-                payload["url"] = new_url
-                changed = True
-
-            # Keep the catalogue filename aligned with the actual release asset.
-            if payload.get("filename") != asset_name:
-                payload["filename"] = asset_name
-                changed = True
-
-            print(f"{payload['name']}: {new_version} ({asset_name})")
+            print(f"{payload['name']}: {new_version} ({new_asset_name})")
 
         except Exception as error:
             print(f"Failed to update {payload.get('name')}: {error}")
