@@ -15,16 +15,17 @@
       "category": "Game Patches"
     },
     {
-      "id": "kstuff-ng",
-      "name": "Kstuff-NG",
-      "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/latest/download/kstuff.elf",
-      "source": "https://github.com/EchoStretch/kstuff-ng",
-      "details_url": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "author": "EchoStretch",
-      "description": "Kstuff-NG PS5 payload",
-      "version": "latest",
-      "category": "Kernel Exploit"
+  "id": "kstuff-ng",
+  "name": "Kstuff-NG",
+  "filename": "kstuff-v1.01.elf",
+  "url": "https://github.com/EchoStretch/kstuff-ng/releases/latest/download/kstuff.elf",
+  "source": "https://github.com/EchoStretch/kstuff-ng",
+  "details_url": "https://github.com/EchoStretch/kstuff-ng/blob/main/README.md",
+  "author": "EchoStretch",
+  "description": "PS5 Kstuff-NG payload",
+  "version": "v1.01",
+  "last_update": "2026-11-30",
+  "category": "System"
     }
   ]
 }
