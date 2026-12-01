@@ -13,7 +13,11 @@ def get_latest_release(repo_url):
         return None
 
     owner, repo = parts[0], parts[1].removesuffix(".git")
-    api = f"https://api.github.com/repos/{owner}/{repo}/releases/latest"
+
+    api = (
+        f"https://api.github.com/repos/"
+        f"{owner}/{repo}/releases?per_page=100"
+    )
 
     request = urllib.request.Request(
         api,
@@ -24,7 +28,20 @@ def get_latest_release(repo_url):
     )
 
     with urllib.request.urlopen(request, timeout=20) as response:
-        return json.loads(response.read())
+        releases = json.loads(response.read())
+
+    releases = [
+        r for r in releases
+        if not r.get("draft") and r.get("published_at")
+    ]
+
+    if not releases:
+        return None
+
+    return max(
+        releases,
+        key=lambda r: r["published_at"]
+    )
 
 
 def main():
@@ -34,17 +51,18 @@ def main():
     changed = False
 
     for payload in data.get("payloads", []):
-        source = payload.get("source", "")
-        current_url = payload.get("url", "")
-
         try:
-            release = get_latest_release(source)
+            release = get_latest_release(payload.get("source", ""))
 
             if not release:
+                print(f"No releases found: {payload['name']}")
                 continue
 
+            asset_name = urlparse(
+                payload.get("url", "")
+            ).path.split("/")[-1]
+
             assets = release.get("assets", [])
-            asset_name = urlparse(current_url).path.split("/")[-1]
 
             matching_asset = next(
                 (a for a in assets if a["name"] == asset_name),
@@ -53,22 +71,27 @@ def main():
 
             if not matching_asset:
                 print(
-                    f"Asset not found for {payload['name']}: {asset_name}"
+                    f"Asset not found for {payload['name']}: "
+                    f"{asset_name}"
                 )
                 continue
 
             new_version = release["tag_name"]
-            new_date = release.get("published_at", "")[:10]
+            new_date = release["published_at"][:10]
 
             if payload.get("version") != new_version:
                 payload["version"] = new_version
+                changed = True
+
+            if payload.get("last_update") != new_date:
                 payload["last_update"] = new_date
                 changed = True
 
-            # Create a versioned installation filename.
+            extension = "." + asset_name.rsplit(".", 1)[-1]
+
             versioned_filename = (
-                f"{payload.get('id', 'payload')}-{new_version}"
-                f"{'.elf' if asset_name.endswith('.elf') else '.bin'}"
+                f"{payload.get('id', 'payload')}-"
+                f"{new_version}{extension}"
             )
 
             if payload.get("filename") != versioned_filename:
@@ -76,12 +99,12 @@ def main():
                 changed = True
 
             print(
-                f"{payload['name']} is {new_version} "
+                f"{payload['name']}: {new_version} "
                 f"({versioned_filename})"
             )
 
         except Exception as error:
-            print(f"Could not check {payload.get('name')}: {error}")
+            print(f"Failed to update {payload.get('name')}: {error}")
             raise
 
     if changed:
