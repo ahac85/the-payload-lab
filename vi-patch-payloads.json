@@ -1,0 +1,18 @@
+{
+  "name": "VI-Patch",
+  "payloads": [
+    {
+      "id": "vi-patch",
+      "name": "VI-Patch (GTA VI)",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/latest/download/vi-patch.elf",
+      "source": "https://github.com/ZiZc3/VI-Patch",
+      "details_url": "https://github.com/ZiZc3/VI-Patch",
+      "author": "ZiZc3",
+      "description": "Grand Theft Auto VI PS5 payload. Includes FPS, weather, graphics and gameplay patches. Use either this payload or the VI-Patch XML, not both.",
+      "version": "v1.8",
+      "last_update": "2026-12-01",
+      "category": "Game Patches"
+    }
+  ]
+}
