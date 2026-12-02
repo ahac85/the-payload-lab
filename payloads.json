@@ -223,6 +223,20 @@
       "category": "Networking & Servers",
       "last_update": "2026-09-20",
       "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32"
+    },
+    {
+      "id": "ps5-web-file-manager",
+      "name": "PS5 Web File Manager",
+      "filename": "web-file-mgr-v1.15.elf",
+      "asset_name": "web-file-mgr-v1.15.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf",
+      "source": "https://github.com/owendswang/ps5-web-file-manager",
+      "details_url": "https://github.com/owendswang/ps5-web-file-manager/releases/tag/v1.15",
+      "author": "owendswang",
+      "description": "Web-based PS5 file manager with local and network file operations, SMB/FTP/WebDAV paths, NTFS USB read/write and PKG installation support.",
+      "version": "v1.15",
+      "category": "File Management",
+      "last_update": "2026-11-26"
     }
   ]
 }
