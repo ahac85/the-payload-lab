@@ -13,7 +13,8 @@
       "description": "GTA VI PS5 payload",
       "version": "v1.9",
       "category": "Game Patches",
-      "last_update": "2026-12-01"
+      "last_update": "2026-12-01",
+      "checksum": "42d1d52c60ed69eb5b3e9470e4635f28bd6ab51d18975e0fa9d2dbb1c3e48994"
     },
     {
       "id": "kstuff-ng",
@@ -30,7 +31,8 @@
       "last_update": "2026-12-02",
       "stable_tags": [
         "v1.00"
-      ]
+      ],
+      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c"
     },
     {
       "id": "ps5-cleanup",
@@ -45,7 +47,8 @@
       "description": "PS5 Cleanup utility payload",
       "version": "v1.4",
       "category": "System Tools",
-      "last_update": "2026-11-28"
+      "last_update": "2026-11-28",
+      "checksum": "b696f850b31dabd63b3942327a58c0ca65056bda8b3fe74c695e1792f80cb114"
     },
     {
       "id": "gtavi-unlockfps",
@@ -60,7 +63,8 @@
       "description": "Unlocks the 30 FPS cap, fixes delta-time speed, and adds customizable TAA2U/PSSR scaling and 120 Hz support for GTA VI on PS5 and PS5 Pro.",
       "version": "v1.30",
       "category": "Game Patches",
-      "last_update": "2026-12-01"
+      "last_update": "2026-12-01",
+      "checksum": "bd29e3fda4bad8d009454e6490350ad32db6410a3f77d6514d9e242d6df10dd0"
     },
     {
       "id": "ps-patch-system",
@@ -74,7 +78,8 @@
       "description": "PS5 Prospero patch-bundle loader for the PS Patch System.",
       "version": "38108724867",
       "category": "System Tools",
-      "last_update": "2026-10-11"
+      "last_update": "2026-10-11",
+      "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589"
     },
     {
       "id": "ps5upload",
@@ -88,7 +93,8 @@
       "description": "PS5Upload payload utility",
       "version": "v13.0.17",
       "category": "System Tools",
-      "last_update": "2026-12-02"
+      "last_update": "2026-12-02",
+      "checksum": "2a9bdd7081555db0c8d5921b1d60ec79ef4c04dd4781e4d65824a844d7a8a6b4"
     },
     {
       "id": "garlic-savemgr",
@@ -207,7 +213,8 @@
       "description": "Play PS4 fake PKGs from an exFAT USB drive on a jailbroken PS5 without installing the game packages to internal storage.",
       "version": "v0.8.0",
       "category": "Utilities & Tools",
-      "last_update": "2026-11-13"
+      "last_update": "2026-11-13",
+      "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac"
     },
     {
       "id": "ftpsrv-drakmor",
@@ -236,7 +243,8 @@
       "description": "Web-based PS5 file manager with local and network file operations, SMB/FTP/WebDAV paths, NTFS USB read/write and PKG installation support.",
       "version": "v1.15",
       "category": "File Management",
-      "last_update": "2026-11-26"
+      "last_update": "2026-11-26",
+      "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff"
     },
     {
       "id": "ps5-account-tools",
