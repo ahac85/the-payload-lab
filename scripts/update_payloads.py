@@ -33,7 +33,7 @@ def get_json(url):
 def matches(pattern, filename):
     if "*" not in pattern:
         return filename == pattern
-    return re.fullmatch(re.escape(pattern).replace(r"\\*", r".*"), filename) is not None
+    return re.fullmatch(re.escape(pattern).replace(r"\*", r".*"), filename) is not None
 
 with open(MANIFEST, "r", encoding="utf-8") as handle:
     catalog = json.load(handle)
