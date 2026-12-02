@@ -19,6 +19,7 @@ SOURCES = {
     "nanodns": ("niakw/nanoDNS-Encore", "nanodns.elf"),
     "ps5-dump-forge": ("quer3q/ps5-dump-forge", "ps5-dump-forge-*-ps5.elf"),
     "disk-space-analyzer": ("igorwojda/ps5-disk-space-analyzer", "disk-space-analyzer-v*.elf"),
+    "ps5-tailscale-neokuze": ("neokuze/ps5-tailscale", "tailscale-*.elf"),
     "shadowmountplus": ("drakmor/ShadowMountPlus", "shadowmountplus.elf"),
 }
 
