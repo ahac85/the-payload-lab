@@ -35,17 +35,17 @@
     {
       "id": "ps5-cleanup",
       "name": "PS5 Cleanup",
-      "filename": "ps5cleanup_v1.4.elf",
+      "filename": "ps5cleanup_v1.3.elf",
       "asset_prefix": "ps5cleanup_v",
       "asset_suffix": ".elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/ps5cleanup_v1.4.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.3/ps5cleanup_v1.3.elf",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
       "details_url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases",
       "author": "da_Chris86",
       "description": "PS5 Cleanup utility payload",
-      "version": "v1.4",
+      "version": "v1.3",
       "category": "System Tools",
-      "last_update": "2026-11-28"
+      "last_update": "2026-11-22"
     },
     {
       "id": "gtavi-unlockfps",
