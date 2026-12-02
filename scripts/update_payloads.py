@@ -15,6 +15,7 @@ SOURCES = {
     "ps-patch-system": ("illusionyy/ps-patch-system", "patch-bundle-loader-prospero.elf"),
     "ps5upload": ("phantomptr/ps5upload", "ps5upload-*.elf"),
     "garlic-savemgr": ("earthonion/garlic-savemgr", "garlic-savemgr.elf"),
+    "pldmgr": ("itsPLK/ps5-payload-manager", "pldmgr_*.elf"),
 }
 
 def get_json(url):
