@@ -1,0 +1,83 @@
+import json
+import os
+import re
+import urllib.request
+from datetime import datetime, timezone
+
+MANIFEST = "payloads.json"
+
+# Each entry is matched to the exact PS5 ELF asset, not companion files.
+SOURCES = {
+    "vi-patch": ("ZiZc3/VI-Patch", "vi-patch.elf"),
+    "kstuff-ng": ("EchoStretch/kstuff-ng", "kstuff.elf"),
+    "ps5-cleanup": ("xXBneutzerNameXx/PS5-Cleanup", "ps5cleanup_*.elf"),
+    "gtavi-unlockfps": ("HSgod/ps5-fpsunlocker-gta6", "GTAVI.UnlockFPS_*.elf"),
+    "ps-patch-system": ("illusionyy/ps-patch-system", "patch-bundle-loader-prospero.elf"),
+    "ps5upload": ("phantomptr/ps5upload", "ps5upload-*.elf"),
+}
+
+def get_json(url):
+    request = urllib.request.Request(
+        url,
+        headers={"Accept": "application/vnd.github+json", "User-Agent": "The-Payload-Lab-Updater"},
+    )
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        request.add_header("Authorization", f"Bearer {token}")
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return json.load(response)
+
+def matches(pattern, filename):
+    if "*" not in pattern:
+        return filename == pattern
+    return re.fullmatch(re.escape(pattern).replace(r"\*", r".*"), filename) is not None
+
+with open(MANIFEST, "r", encoding="utf-8") as handle:
+    catalog = json.load(handle)
+
+changed = False
+for payload in catalog.get("payloads", []):
+    config = SOURCES.get(payload.get("id"))
+    if not config:
+        continue
+
+    repo, asset_pattern = config
+    release = get_json(f"https://api.github.com/repos/{repo}/releases/latest")
+    if release.get("draft") or release.get("prerelease"):
+        print(f"Skipping non-stable release for {payload['id']}")
+        continue
+
+    assets = release.get("assets", [])
+    asset = next((item for item in assets if matches(asset_pattern, item.get("name", ""))), None)
+    if not asset:
+        print(f"No matching ELF asset for {payload['id']} at {release.get('tag_name')}; leaving unchanged")
+        continue
+
+    tag = release["tag_name"]
+    url = asset["browser_download_url"]
+    filename = asset["name"]
+    published = (release.get("published_at") or release.get("created_at") or "")[:10]
+    updates = {
+        "version": tag,
+        "url": url,
+        "filename": filename,
+        "asset_name": filename,
+        "last_update": published or datetime.now(timezone.utc).date().isoformat(),
+        "details_url": release.get("html_url", payload.get("details_url", "")),
+    }
+    digest = asset.get("digest")
+    if digest and digest.startswith("sha256:"):
+        updates["checksum"] = digest.split(":", 1)[1]
+
+    for key, value in updates.items():
+        if value and payload.get(key) != value:
+            payload[key] = value
+            changed = True
+    print(f"{payload['id']}: {tag} -> {filename}")
+
+if changed:
+    with open(MANIFEST, "w", encoding="utf-8") as handle:
+        json.dump(catalog, handle, indent=2, ensure_ascii=False)
+        handle.write("\n")
+else:
+    print("No catalog changes.")
