@@ -81,6 +81,6 @@ for payload in catalog.get("payloads", []):
 if changed:
     with open(MANIFEST, "w", encoding="utf-8") as handle:
         json.dump(catalog, handle, indent=2, ensure_ascii=False)
-        handle.write("\\n")
+        handle.write("\n")
 else:
     print("No catalog changes.")
