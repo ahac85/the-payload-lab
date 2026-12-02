@@ -5,8 +5,8 @@ from urllib.parse import urlparse
 
 FILE = "payloads.json"
 
-# Exclude releases labelled beta/pre-release in their title, tag, or notes,
-# even if the publisher forgot to set GitHub's prerelease flag.
+# Check only the release title and tag. Release notes may mention beta testing
+# even when the published release itself is stable.
 BETA_MARKERS = re.compile(
     r"\b(beta|pre[- ]?release|preview|nightly|alpha|release candidate|rc\d*)\b",
     re.IGNORECASE
@@ -39,15 +39,14 @@ def get_latest_release(repo_url, asset_name=None, asset_prefix=None, asset_suffi
             continue
 
         tag = release.get("tag_name", "")
-        release_text = " ".join((
+        release_title = " ".join((
             release.get("name") or "",
-            tag,
-            release.get("body") or ""
+            tag
         ))
 
-        # Explicitly approved stable tags can be retained even if historical
-        # release notes contain beta wording.
-        if tag not in stable_tags and BETA_MARKERS.search(release_text):
+        # Explicitly approved stable tags can be retained if their title
+        # contains wording that would otherwise look like a pre-release.
+        if tag not in stable_tags and BETA_MARKERS.search(release_title):
             print(f"Skipping beta/pre-release: {tag}")
             continue
 
