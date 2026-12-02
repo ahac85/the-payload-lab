@@ -14,6 +14,7 @@ SOURCES = {
     "gtavi-unlockfps": ("HSgod/ps5-fpsunlocker-gta6", "GTAVI.UnlockFPS_*.elf"),
     "ps-patch-system": ("illusionyy/ps-patch-system", "patch-bundle-loader-prospero.elf"),
     "ps5upload": ("phantomptr/ps5upload", "ps5upload-*.elf"),
+    "garlic-savemgr": ("earthonion/garlic-savemgr", "garlic-savemgr.elf"),
 }
 
 def get_json(url):
