@@ -208,6 +208,21 @@
       "version": "v0.8.0",
       "category": "Utilities & Tools",
       "last_update": "2026-11-13"
+    },
+    {
+      "id": "ftpsrv-drakmor",
+      "name": "ftpsrv-ng (drakmor)",
+      "filename": "ftpsrv-ps5.elf",
+      "asset_name": "ftpsrv-ps5.elf",
+      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf",
+      "source": "https://github.com/drakmor/ftpsrv",
+      "details_url": "https://github.com/drakmor/ftpsrv/releases/tag/1.16-ng-stable",
+      "author": "drakmor",
+      "description": "FTP server payload for jailbroken PS4 and PS5, with background file operations, folder size/free-space reporting, a PS5 /proc view and SELF decryption support.",
+      "version": "1.16-ng-stable",
+      "category": "Networking & Servers",
+      "last_update": "2026-09-20",
+      "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32"
     }
   ]
 }
