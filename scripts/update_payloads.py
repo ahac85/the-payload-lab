@@ -22,6 +22,7 @@ SOURCES = {
     "ps5-tailscale-neokuze": ("neokuze/ps5-tailscale", "tailscale-*.elf"),
     "ps4mount": ("gasb07/ps4mount", "ps4mount.elf"),
     "ftpsrv-drakmor": ("drakmor/ftpsrv", "ftpsrv-ps5.elf"),
+    "ps5-web-file-manager": ("owendswang/ps5-web-file-manager", "web-file-mgr-v*.elf"),
     "shadowmountplus": ("drakmor/ShadowMountPlus", "shadowmountplus.elf"),
 }
 
