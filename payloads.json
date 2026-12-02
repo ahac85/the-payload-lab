@@ -43,6 +43,35 @@
       "version": "v1.4",
       "category": "System Tools",
       "last_update": "2026-11-28"
+    },
+    {
+      "id": "gtavi-unlockfps",
+      "name": "GTA VI FPS Unlocker",
+      "filename": "GTAVI.UnlockFPS_v1.30.elf",
+      "asset_prefix": "GTAVI.UnlockFPS_v",
+      "asset_suffix": ".elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/latest/download/GTAVI.UnlockFPS_v1.30.elf",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+      "details_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+      "author": "HSgod",
+      "description": "Unlocks the 30 FPS cap, fixes delta-time speed, and adds customizable TAA2U/PSSR scaling and 120 Hz support for GTA VI on PS5 and PS5 Pro.",
+      "version": "v1.30",
+      "category": "Game Patches",
+      "last_update": "2026-12-01"
+    },
+    {
+      "id": "ps-patch-system",
+      "name": "PS Patch System",
+      "filename": "patch-bundle-loader-prospero.elf",
+      "asset_name": "patch-bundle-loader-prospero.elf",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/latest/download/patch-bundle-loader-prospero.elf",
+      "source": "https://github.com/illusionyy/ps-patch-system",
+      "details_url": "https://github.com/illusionyy/ps-patch-system/releases",
+      "author": "illusionyy",
+      "description": "PS5 Prospero patch-bundle loader for the PS Patch System.",
+      "version": "38108724867",
+      "category": "System Tools",
+      "last_update": "2026-10-11"
     }
   ]
 }
