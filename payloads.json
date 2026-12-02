@@ -89,6 +89,21 @@
       "version": "v13.0.17",
       "category": "System Tools",
       "last_update": "2026-12-02"
+    },
+    {
+      "id": "garlic-savemgr",
+      "name": "Garlic SaveMgr",
+      "filename": "garlic-savemgr.elf",
+      "asset_name": "garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.2/garlic-savemgr.elf",
+      "source": "https://github.com/earthonion/garlic-savemgr",
+      "details_url": "https://github.com/earthonion/garlic-savemgr/releases",
+      "author": "earthonion",
+      "description": "PS5 save manager for browsing, backing up, decrypting, encrypting, resigning and importing PS4 and PS5 saves.",
+      "version": "v2.0.2",
+      "category": "Save Management",
+      "last_update": "2026-11-27",
+      "checksum": "b1d8c2b4f8f3f97273a774e4efeda32273ede6217de1be171c816224b98ac277"
     }
   ]
 }
