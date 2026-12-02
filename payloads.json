@@ -104,6 +104,21 @@
       "category": "Save Management",
       "last_update": "2026-11-27",
       "checksum": "b1d8c2b4f8f3f97273a774e4efeda32273ede6217de1be171c816224b98ac277"
+    },
+    {
+      "id": "pldmgr",
+      "name": "PS5 Payload Manager (pldmgr)",
+      "filename": "pldmgr_v0.6.5.elf",
+      "asset_name": "pldmgr_v0.6.5.elf",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
+      "source": "https://github.com/itsPLK/ps5-payload-manager",
+      "details_url": "https://github.com/itsPLK/ps5-payload-manager/releases",
+      "author": "itsPLK",
+      "description": "Web-based PS5 payload manager for importing, organising and automatically loading payloads.",
+      "version": "v0.6.5",
+      "category": "System Tools",
+      "last_update": "2026-11-30",
+      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
     }
   ]
 }
