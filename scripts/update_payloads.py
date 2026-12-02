@@ -17,6 +17,7 @@ SOURCES = {
     "garlic-savemgr": ("earthonion/garlic-savemgr", "garlic-savemgr.elf"),
     "pldmgr": ("itsPLK/ps5-payload-manager", "pldmgr_*.elf"),
     "ps5-webkit-autoloader": ("itsPLK/ps5-webkit-autoloader", "webkit-autoloader-installer_*.elf"),
+    "cheatrunner": ("notmaj0r/CheatRunner", "CheatRunner.elf"),
     "nanodns": ("niakw/nanoDNS-Encore", "nanodns.elf"),
     "ps5-dump-forge": ("quer3q/ps5-dump-forge", "ps5-dump-forge-*-ps5.elf"),
     "disk-space-analyzer": ("igorwojda/ps5-disk-space-analyzer", "disk-space-analyzer-v*.elf"),
