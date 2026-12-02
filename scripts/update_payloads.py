@@ -25,6 +25,7 @@ SOURCES = {
     "ps4mount": ("gasb07/ps4mount", "ps4mount.elf"),
     "ftpsrv-drakmor": ("drakmor/ftpsrv", "ftpsrv-ps5.elf"),
     "zftpd": ("seregonwar/zftpd", "zftpd-ps5-v*.elf"),
+    "ps5-fpkg-restore": ("thanhsondev/PS5-FPKG-RESTORE", "PS5_FPKG_RESTORE.elf"),
     "ps5-web-file-manager": ("owendswang/ps5-web-file-manager", "web-file-mgr-v*.elf"),
     "ps5-account-tools": ("MangoScango/ps5-account-tools", "ps5-account-tools-v*.elf"),
     "shadowmountplus": ("drakmor/ShadowMountPlus", "shadowmountplus.elf"),
