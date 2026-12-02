@@ -194,6 +194,20 @@
       "category": "Networking & Servers",
       "last_update": "2026-10-09",
       "checksum": "77a1df19da8c269c4738dd9cffa054ce0a0a3993a8f3d8b3b9a10ea1f22d4d36"
+    },
+    {
+      "id": "ps4mount",
+      "name": "PS4Mount",
+      "filename": "ps4mount.elf",
+      "asset_name": "ps4mount.elf",
+      "url": "https://github.com/gasb07/ps4mount/releases/download/v0.8.0/ps4mount.elf",
+      "source": "https://github.com/gasb07/ps4mount",
+      "details_url": "https://github.com/gasb07/ps4mount/releases",
+      "author": "gasb07",
+      "description": "Play PS4 fake PKGs from an exFAT USB drive on a jailbroken PS5 without installing the game packages to internal storage.",
+      "version": "v0.8.0",
+      "category": "Utilities & Tools",
+      "last_update": "2026-11-13"
     }
   ]
 }
