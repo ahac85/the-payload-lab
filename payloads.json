@@ -179,6 +179,21 @@
       "category": "Utilities & Tools",
       "last_update": "2026-12-02",
       "checksum": "598f4c36eba6e45340aca3f4e86be3874f40b8c79a2452946ee85b3e476c295b"
+    },
+    {
+      "id": "ps5-tailscale-neokuze",
+      "name": "PS5 Tailscale (neokuze)",
+      "filename": "tailscale-1.0.0.elf",
+      "asset_name": "tailscale-1.0.0.elf",
+      "url": "https://github.com/neokuze/ps5-tailscale/releases/download/1.0.0/tailscale-1.0.0.elf",
+      "source": "https://github.com/neokuze/ps5-tailscale",
+      "details_url": "https://github.com/neokuze/ps5-tailscale/releases/tag/1.0.0",
+      "author": "neokuze",
+      "description": "Tailscale for jailbroken PS5: reach the console remotely over your tailnet for Remote Play.",
+      "version": "1.0.0",
+      "category": "Networking & Servers",
+      "last_update": "2026-10-09",
+      "checksum": "77a1df19da8c269c4738dd9cffa054ce0a0a3993a8f3d8b3b9a10ea1f22d4d36"
     }
   ]
 }
