@@ -149,6 +149,21 @@
       "category": "Networking & Servers",
       "last_update": "2026-11-28",
       "checksum": "abf3c18274acd01fc270dda23db5679da7444937c169accaccd1bbed7cc065c3"
+    },
+    {
+      "id": "ps5-dump-forge",
+      "name": "PS5 Dump Forge",
+      "filename": "ps5-dump-forge-0.6.1-ps5.elf",
+      "asset_name": "ps5-dump-forge-0.6.1-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
+      "source": "https://github.com/quer3q/ps5-dump-forge",
+      "details_url": "https://github.com/quer3q/ps5-dump-forge/releases",
+      "author": "quer3q",
+      "description": "PS5 toolkit for working with game dumps, including installed-game sources and dump conversion/build workflows.",
+      "version": "v0.6.1",
+      "category": "Game Utilities",
+      "last_update": "2026-11-29",
+      "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac"
     }
   ]
 }
