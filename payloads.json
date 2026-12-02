@@ -237,6 +237,21 @@
       "version": "v1.15",
       "category": "File Management",
       "last_update": "2026-11-26"
+    },
+    {
+      "id": "ps5-account-tools",
+      "name": "PS5 Account Tools",
+      "filename": "ps5-account-tools-v1.2.elf",
+      "asset_name": "ps5-account-tools-v1.2.elf",
+      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.2/ps5-account-tools-v1.2.elf",
+      "source": "https://github.com/MangoScango/ps5-account-tools",
+      "details_url": "https://github.com/MangoScango/ps5-account-tools/releases/tag/v1.2",
+      "author": "MangoScango",
+      "description": "PS5 local account management payload for offline activation, fake PSN sign-in and profile avatar changes. Treat an existing account's Account ID as permanent; changing it or deactivating can prevent games tied to that account from launching.",
+      "version": "v1.2",
+      "category": "Account Management",
+      "last_update": "2026-09-19",
+      "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a"
     }
   ]
 }
