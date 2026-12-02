@@ -119,6 +119,21 @@
       "category": "System Tools",
       "last_update": "2026-11-30",
       "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
+    },
+    {
+      "id": "shadowmountplus",
+      "name": "ShadowMountPlus",
+      "filename": "shadowmountplus.elf",
+      "asset_name": "shadowmountplus.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
+      "source": "https://github.com/drakmor/ShadowMountPlus",
+      "details_url": "https://github.com/drakmor/ShadowMountPlus/releases",
+      "author": "drakmor",
+      "description": "Fully automated background auto-mounter payload for jailbroken PS5 consoles.",
+      "version": "1.7beta12",
+      "category": "Utilities & Tools",
+      "last_update": "2026-11-08",
+      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd"
     }
   ]
 }
