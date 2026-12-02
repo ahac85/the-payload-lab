@@ -21,6 +21,7 @@ SOURCES = {
     "disk-space-analyzer": ("igorwojda/ps5-disk-space-analyzer", "disk-space-analyzer-v*.elf"),
     "ps5-tailscale-neokuze": ("neokuze/ps5-tailscale", "tailscale-*.elf"),
     "ps4mount": ("gasb07/ps4mount", "ps4mount.elf"),
+    "ftpsrv-drakmor": ("drakmor/ftpsrv", "ftpsrv-ps5.elf"),
     "shadowmountplus": ("drakmor/ShadowMountPlus", "shadowmountplus.elf"),
 }
 
