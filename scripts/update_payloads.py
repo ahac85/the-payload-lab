@@ -17,6 +17,7 @@ SOURCES = {
     "garlic-savemgr": ("earthonion/garlic-savemgr", "garlic-savemgr.elf"),
     "pldmgr": ("itsPLK/ps5-payload-manager", "pldmgr_*.elf"),
     "nanodns": ("niakw/nanoDNS-Encore", "nanodns.elf"),
+    "ps5-dump-forge": ("quer3q/ps5-dump-forge", "ps5-dump-forge-*-ps5.elf"),
     "shadowmountplus": ("drakmor/ShadowMountPlus", "shadowmountplus.elf"),
 }
 
