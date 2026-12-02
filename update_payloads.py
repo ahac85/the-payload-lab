@@ -5,10 +5,10 @@ from urllib.parse import urlparse
 
 FILE = "payloads.json"
 
-# Releases whose notes/title explicitly identify them as beta/pre-release
-# are excluded, even when GitHub's API incorrectly sets prerelease=false.
+# Exclude releases labelled beta/pre-release in their title, tag, or notes,
+# even if the publisher forgot to set GitHub's prerelease flag.
 BETA_MARKERS = re.compile(
-    r"\\b(beta|pre[- ]?release|preview|nightly|alpha|release candidate|\\brc\\d*)\\b",
+    r"\b(beta|pre[- ]?release|preview|nightly|alpha|release candidate|rc\d*)\b",
     re.IGNORECASE
 )
 
@@ -45,10 +45,9 @@ def get_latest_release(repo_url, asset_name=None, asset_prefix=None, asset_suffi
             release.get("body") or ""
         ))
 
-        # An explicitly approved stable tag can be retained even if the
-        # project's release notes use "beta" in historical wording.
-        explicitly_approved = tag in stable_tags
-        if not explicitly_approved and BETA_MARKERS.search(release_text):
+        # Explicitly approved stable tags can be retained even if historical
+        # release notes contain beta wording.
+        if tag not in stable_tags and BETA_MARKERS.search(release_text):
             print(f"Skipping beta/pre-release: {tag}")
             continue
 
@@ -121,7 +120,7 @@ def main():
     if changed:
         with open(FILE, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=2, ensure_ascii=False)
-            f.write("\\n")
+            f.write("\n")
         print("Payload catalogue updated.")
     else:
         print("No changes needed.")
