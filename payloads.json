@@ -20,14 +20,14 @@
       "name": "Kstuff-NG",
       "filename": "kstuff.elf",
       "asset_name": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng",
       "details_url": "https://github.com/EchoStretch/kstuff-ng/blob/main/README.md",
       "author": "EchoStretch",
       "description": "PS5 Kstuff-NG payload",
-      "version": "v1.00",
+      "version": "v1.02",
       "category": "System",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-02",
       "stable_tags": [
         "v1.00"
       ]
