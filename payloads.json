@@ -260,6 +260,21 @@
       "category": "Account Management",
       "last_update": "2026-09-19",
       "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a"
+    },
+    {
+      "id": "ps5-webkit-autoloader",
+      "name": "PS5 WebKit Autoloader",
+      "filename": "webkit-autoloader-installer_v0.8.4.elf",
+      "asset_name": "webkit-autoloader-installer_v0.8.4.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader",
+      "details_url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/tag/v0.8.4",
+      "author": "itsPLK",
+      "description": "Offline WebKit exploit autoloader for PS5. Installs a homescreen shortcut and supports firmware 3.00–13.60.",
+      "version": "v0.8.4",
+      "category": "Loaders",
+      "last_update": "2026-11-23",
+      "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6"
     }
   ]
 }
