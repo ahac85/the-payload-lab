@@ -66,21 +66,6 @@
       "asset_name": "ps5cleanup_v1.4.elf"
     },
     {
-      "id": "vicetuner",
-      "name": "ViceTuner (GTA VI)",
-      "filename": "ViceTuner_v2.0.0.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.0.0/ViceTuner_v2.0.0.elf",
-      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
-      "details_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/tag/v2.0.0",
-      "author": "HSgod",
-      "description": "All-in-one live GTA VI runtime tuner for PS5 and PS5 Pro, combining FPS unlocking, native frame generation, VRR LFC, live resolution scaling, camera and ultrawide controls, weather controls, and ReShade-style visual profiles.",
-      "version": "v2.0.0",
-      "category": "Game Patches",
-      "last_update": "2026-12-04",
-      "checksum": "a1053262b03730a0854be070f61cda08379a4201955bb2c2e248714b1ccfaba5",
-      "asset_name": "ViceTuner_v2.0.0.elf"
-    },
-    {
       "id": "ps-patch-system",
       "name": "PS Patch System",
       "filename": "patch-bundle-loader-prospero.elf",
