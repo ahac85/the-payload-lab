@@ -21,18 +21,15 @@
       "name": "Kstuff-NG",
       "filename": "kstuff.elf",
       "asset_name": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng",
-      "details_url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.03",
+      "details_url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.02",
       "author": "EchoStretch",
-      "description": "PS5 Kstuff-NG payload",
-      "version": "v1.03",
+      "description": "PS5 Kstuff-NG payload, pinned to v1.02 at the user's request.",
+      "version": "v1.02",
       "category": "System",
-      "last_update": "2026-12-03",
-      "stable_tags": [
-        "v1.00"
-      ],
-      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701"
+      "last_update": "2026-12-02",
+      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c"
     },
     {
       "id": "ps5-cleanup",
