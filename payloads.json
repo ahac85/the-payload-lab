@@ -55,8 +55,6 @@
       "id": "vicetuner",
       "name": "ViceTuner (GTA VI)",
       "filename": "ViceTuner_v2.0.0.elf",
-      "asset_prefix": "GTAVI.UnlockFPS_v",
-      "asset_suffix": ".elf",
       "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.0.0/ViceTuner_v2.0.0.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "details_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/tag/v2.0.0",
