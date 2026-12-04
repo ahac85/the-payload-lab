@@ -9,7 +9,6 @@ MANIFEST = "payloads.json"
 # Each entry is matched to the exact PS5 ELF asset, not companion files.
 SOURCES = {
     "vi-patch": ("ZiZc3/VI-Patch", "vi-patch.elf"),
-    "kstuff-ng": ("EchoStretch/kstuff-ng", "kstuff.elf"),
     "ps5-cleanup": ("xXBneutzerNameXx/PS5-Cleanup", "ps5cleanup_*.elf"),
     "vicetuner": ("HSgod/ps5-fpsunlocker-gta6", "ViceTuner_v*.elf"),
     "ps-patch-system": ("illusionyy/ps-patch-system", "patch-bundle-loader-prospero.elf"),
