@@ -86,32 +86,32 @@
     {
       "id": "ps5upload",
       "name": "PS5Upload",
-      "filename": "ps5upload-13.1.0.elf",
-      "asset_name": "ps5upload-13.1.0.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.0/ps5upload-13.1.0.elf",
+      "filename": "ps5upload-13.1.2.elf",
+      "asset_name": "ps5upload-13.1.2.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/ps5upload-13.1.2.elf",
       "source": "https://github.com/phantomptr/ps5upload",
-      "details_url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.0",
+      "details_url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.2",
       "author": "phantomptr",
       "description": "PS5Upload payload utility",
-      "version": "v13.1.0",
+      "version": "v13.1.2",
       "category": "System Tools",
       "last_update": "2026-12-04",
-      "checksum": "6b9214d02d615b4070358a71fdad7591a1f13c844718c8704faef2ada21b9135"
+      "checksum": "c41363867c04f2e7e0bc269085c4deb5013f086859381b13fa2eee399e3f6fcc"
     },
     {
       "id": "garlic-savemgr",
       "name": "Garlic SaveMgr",
       "filename": "garlic-savemgr.elf",
       "asset_name": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.2/garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.4/garlic-savemgr.elf",
       "source": "https://github.com/earthonion/garlic-savemgr",
-      "details_url": "https://github.com/earthonion/garlic-savemgr/releases/tag/v2.0.2",
+      "details_url": "https://github.com/earthonion/garlic-savemgr/releases/tag/v2.0.4",
       "author": "earthonion",
       "description": "PS5 save manager for browsing, backing up, decrypting, encrypting, resigning and importing PS4 and PS5 saves.",
-      "version": "v2.0.2",
+      "version": "v2.0.4",
       "category": "Save Management",
-      "last_update": "2026-11-27",
-      "checksum": "b1d8c2b4f8f3f97273a774e4efeda32273ede6217de1be171c816224b98ac277"
+      "last_update": "2026-12-04",
+      "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2"
     },
     {
       "id": "pldmgr",
