@@ -6,33 +6,33 @@
       "name": "VI-Patch (GTA VI)",
       "filename": "vi-patch.elf",
       "asset_name": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
       "source": "https://github.com/ZiZc3/VI-Patch",
-      "details_url": "https://github.com/ZiZc3/VI-Patch/releases/tag/v1.9.1",
+      "details_url": "https://github.com/ZiZc3/VI-Patch/releases/tag/v1.9.2",
       "author": "ZiZc3",
       "description": "GTA VI PS5 payload",
-      "version": "v1.9.1",
+      "version": "v1.9.2",
       "category": "Game Patches",
-      "last_update": "2026-12-02",
-      "checksum": "38334bccd19fa12fe86b430b41873c0c635ec558c51f3ff53f03a487fa48eb2b"
+      "last_update": "2026-12-03",
+      "checksum": "5b03645fd5d0e152eca5b7cb4bb81b2ab3fa55af9f99ce4ed5082aeacc97ad05"
     },
     {
       "id": "kstuff-ng",
       "name": "Kstuff-NG",
       "filename": "kstuff.elf",
       "asset_name": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng",
-      "details_url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.02",
+      "details_url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.03",
       "author": "EchoStretch",
       "description": "PS5 Kstuff-NG payload",
-      "version": "v1.02",
+      "version": "v1.03",
       "category": "System",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "stable_tags": [
         "v1.00"
       ],
-      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c"
+      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701"
     },
     {
       "id": "ps5-cleanup",
@@ -86,17 +86,17 @@
     {
       "id": "ps5upload",
       "name": "PS5Upload",
-      "filename": "ps5upload-13.0.21.elf",
-      "asset_name": "ps5upload-13.0.21.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.21/ps5upload-13.0.21.elf",
+      "filename": "ps5upload-13.1.0.elf",
+      "asset_name": "ps5upload-13.1.0.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.0/ps5upload-13.1.0.elf",
       "source": "https://github.com/phantomptr/ps5upload",
-      "details_url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.21",
+      "details_url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.0",
       "author": "phantomptr",
       "description": "PS5Upload payload utility",
-      "version": "v13.0.21",
+      "version": "v13.1.0",
       "category": "System Tools",
-      "last_update": "2026-12-03",
-      "checksum": "64e56f877a1a3839537892cdcb36ea04055e39bd03f9d351f676f577bdb45294"
+      "last_update": "2026-12-04",
+      "checksum": "6b9214d02d615b4070358a71fdad7591a1f13c844718c8704faef2ada21b9135"
     },
     {
       "id": "garlic-savemgr",
@@ -176,17 +176,17 @@
     {
       "id": "disk-space-analyzer",
       "name": "Disk Space Analyzer",
-      "filename": "disk-space-analyzer-v1.5.1.elf",
-      "asset_name": "disk-space-analyzer-v1.5.1.elf",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.1/disk-space-analyzer-v1.5.1.elf",
+      "filename": "disk-space-analyzer-v1.6.2.elf",
+      "asset_name": "disk-space-analyzer-v1.6.2.elf",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer",
-      "details_url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.5.1",
+      "details_url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/tag/v1.6.2",
       "author": "igorwojda",
       "description": "Disk Space Analyzer for PS5",
-      "version": "v1.5.1",
+      "version": "v1.6.2",
       "category": "Utilities & Tools",
-      "last_update": "2026-12-02",
-      "checksum": "5a1cd056724e974963e689772d49bc04cb02824e06b4fff22a2a57b073e13100"
+      "last_update": "2026-12-04",
+      "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc"
     },
     {
       "id": "ps5-tailscale-neokuze",
