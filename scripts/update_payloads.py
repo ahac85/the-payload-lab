@@ -11,7 +11,7 @@ SOURCES = {
     "vi-patch": ("ZiZc3/VI-Patch", "vi-patch.elf"),
     "kstuff-ng": ("EchoStretch/kstuff-ng", "kstuff.elf"),
     "ps5-cleanup": ("xXBneutzerNameXx/PS5-Cleanup", "ps5cleanup_*.elf"),
-    "gtavi-unlockfps": ("HSgod/ps5-fpsunlocker-gta6", "GTAVI.UnlockFPS_*.elf"),
+    "vicetuner": ("HSgod/ps5-fpsunlocker-gta6", "ViceTuner_v*.elf"),
     "ps-patch-system": ("illusionyy/ps-patch-system", "patch-bundle-loader-prospero.elf"),
     "ps5upload": ("phantomptr/ps5upload", "ps5upload-*.elf"),
     "garlic-savemgr": ("earthonion/garlic-savemgr", "garlic-savemgr.elf"),
