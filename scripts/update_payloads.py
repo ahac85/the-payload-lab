@@ -28,6 +28,7 @@ SOURCES = {
     "ps5-web-file-manager": ("owendswang/ps5-web-file-manager", "web-file-mgr-v*.elf"),
     "ps5-account-tools": ("MangoScango/ps5-account-tools", "ps5-account-tools-v*.elf"),
     "shadowmountplus": ("drakmor/ShadowMountPlus", "shadowmountplus.elf"),
+    "nanodns-drakmor": ("drakmor/nanoDNS", "nanodns.elf"),
 }
 
 def get_json(url):
