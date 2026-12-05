@@ -110,7 +110,8 @@
       "version": "v0.6.6",
       "category": "System Tools",
       "last_update": "2026-12-05",
-      "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
+      "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
+      "icon_key": "official-pldmgr-icon0"
     },
     {
       "id": "shadowmountplus",
