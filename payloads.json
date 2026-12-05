@@ -125,7 +125,7 @@
     },
     {
       "id": "nanodns-drakmor",
-      "name": "nanoDNS (Drakmor official)",
+      "name": "nanoDNS",
       "filename": "nanodns.elf",
       "asset_name": "nanodns.elf",
       "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
