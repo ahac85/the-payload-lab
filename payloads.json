@@ -125,18 +125,18 @@
     },
     {
       "id": "nanodns",
-      "name": "nanoDNS Encore (13.60)",
+      "name": "nanoDNS (Drakmor)",
       "filename": "nanodns.elf",
       "asset_name": "nanodns.elf",
-      "url": "https://github.com/niakw/nanoDNS-Encore/releases/download/v0.4-13.60.4/nanodns.elf",
-      "source": "https://github.com/niakw/nanoDNS-Encore",
-      "details_url": "https://github.com/niakw/nanoDNS-Encore/releases/tag/v0.4-13.60.4",
-      "author": "niakw",
-      "description": "Hardened PS5 DNS proxy with mandatory domain-blocking rules and upstream DNS failover. Firmware 13.60-targeted build; install the matching nanodns4096.ini configuration from the release bundle.",
-      "version": "v0.4-13.60.4",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
+      "source": "https://github.com/drakmor/nanoDNS",
+      "details_url": "https://github.com/drakmor/nanoDNS/releases/tag/0.4",
+      "author": "drakmor",
+      "description": "Original PS4/PS5 DNS proxy payload by Drakmor, with configurable local DNS overrides, upstream resolvers, exceptions and query logging.",
+      "version": "0.4",
       "category": "Networking & Servers",
-      "last_update": "2026-11-28",
-      "checksum": "abf3c18274acd01fc270dda23db5679da7444937c169accaccd1bbed7cc065c3"
+      "last_update": "2026-08-04",
+      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5"
     },
     {
       "id": "ps5-dump-forge",
