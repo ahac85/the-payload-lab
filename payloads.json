@@ -14,7 +14,8 @@
       "version": "v1.9.4",
       "category": "Game Patches",
       "last_update": "2026-12-04",
-      "checksum": "83bad0e843b0e7c51c29f0db70717458ac89df8f65ba44a0af748b40432d84b3"
+      "checksum": "83bad0e843b0e7c51c29f0db70717458ac89df8f65ba44a0af748b40432d84b3",
+      "icon_key": "payload-vi-patch"
     },
     {
       "id": "kstuff-ng",
@@ -29,7 +30,8 @@
       "version": "v1.04",
       "category": "System",
       "last_update": "2026-12-04",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
+      "icon_key": "payload-kstuff-ng"
     },
     {
       "id": "ps5-cleanup",
@@ -46,7 +48,8 @@
       "category": "System Tools",
       "last_update": "2026-11-28",
       "checksum": "b696f850b31dabd63b3942327a58c0ca65056bda8b3fe74c695e1792f80cb114",
-      "asset_name": "ps5cleanup_v1.4.elf"
+      "asset_name": "ps5cleanup_v1.4.elf",
+      "icon_key": "payload-ps5-cleanup"
     },
     {
       "id": "ps-patch-system",
@@ -61,7 +64,8 @@
       "version": "38108724867",
       "category": "System Tools",
       "last_update": "2026-10-11",
-      "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589"
+      "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589",
+      "icon_key": "payload-ps-patch-system"
     },
     {
       "id": "ps5upload",
@@ -76,7 +80,8 @@
       "version": "v13.1.4",
       "category": "System Tools",
       "last_update": "2026-12-05",
-      "checksum": "8627f93197ca6d27be4c6bf5e314ad57716b751a8e3a213e10e9aff47b9a3227"
+      "checksum": "8627f93197ca6d27be4c6bf5e314ad57716b751a8e3a213e10e9aff47b9a3227",
+      "icon_key": "payload-ps5upload"
     },
     {
       "id": "garlic-savemgr",
@@ -91,7 +96,8 @@
       "version": "v2.0.4",
       "category": "Save Management",
       "last_update": "2026-12-04",
-      "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2"
+      "checksum": "b2044181f43c3a5372796f56e2fffe866374b0523ecc985bc5edb9dcb488caf2",
+      "icon_key": "payload-garlic-savemgr"
     },
     {
       "id": "pldmgr",
@@ -106,7 +112,8 @@
       "version": "v0.6.6",
       "category": "System Tools",
       "last_update": "2026-12-05",
-      "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43"
+      "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
+      "icon_key": "payload-pldmgr"
     },
     {
       "id": "shadowmountplus",
@@ -121,7 +128,8 @@
       "version": "1.7beta12",
       "category": "Utilities & Tools",
       "last_update": "2026-11-08",
-      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd"
+      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
+      "icon_key": "payload-shadowmountplus"
     },
     {
       "id": "ps5-dump-forge",
@@ -136,7 +144,8 @@
       "version": "v0.6.1",
       "category": "Game Utilities",
       "last_update": "2026-11-29",
-      "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac"
+      "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac",
+      "icon_key": "payload-ps5-dump-forge"
     },
     {
       "id": "disk-space-analyzer",
@@ -151,7 +160,8 @@
       "version": "v1.6.2",
       "category": "Utilities & Tools",
       "last_update": "2026-12-04",
-      "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc"
+      "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc",
+      "icon_key": "payload-disk-space-analyzer"
     },
     {
       "id": "ps5-tailscale-neokuze",
@@ -166,7 +176,8 @@
       "version": "1.0.0",
       "category": "Networking & Servers",
       "last_update": "2026-10-09",
-      "checksum": "77a1df19da8c269c4738dd9cffa054ce0a0a3993a8f3d8b3b9a10ea1f22d4d36"
+      "checksum": "77a1df19da8c269c4738dd9cffa054ce0a0a3993a8f3d8b3b9a10ea1f22d4d36",
+      "icon_key": "payload-ps5-tailscale-neokuze"
     },
     {
       "id": "ps4mount",
@@ -181,7 +192,8 @@
       "version": "v0.8.0",
       "category": "Utilities & Tools",
       "last_update": "2026-11-13",
-      "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac"
+      "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
+      "icon_key": "payload-ps4mount"
     },
     {
       "id": "ftpsrv-drakmor",
@@ -196,7 +208,8 @@
       "version": "1.16-ng-stable",
       "category": "Networking & Servers",
       "last_update": "2026-09-20",
-      "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32"
+      "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
+      "icon_key": "payload-ftpsrv-drakmor"
     },
     {
       "id": "ps5-web-file-manager",
@@ -211,7 +224,8 @@
       "version": "v1.15",
       "category": "File Management",
       "last_update": "2026-11-26",
-      "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff"
+      "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
+      "icon_key": "payload-ps5-web-file-manager"
     },
     {
       "id": "ps5-account-tools",
@@ -226,7 +240,8 @@
       "version": "v1.2",
       "category": "Account Management",
       "last_update": "2026-09-19",
-      "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a"
+      "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a",
+      "icon_key": "payload-ps5-account-tools"
     },
     {
       "id": "ps5-webkit-autoloader",
@@ -241,7 +256,8 @@
       "version": "v0.8.4",
       "category": "Loaders",
       "last_update": "2026-11-23",
-      "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6"
+      "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
+      "icon_key": "payload-ps5-webkit-autoloader"
     },
     {
       "id": "cheatrunner",
@@ -256,7 +272,8 @@
       "version": "v0.18.1",
       "category": "Utilities & Tools",
       "last_update": "2026-11-03",
-      "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8"
+      "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
+      "icon_key": "payload-cheatrunner"
     },
     {
       "id": "zftpd",
@@ -271,7 +288,8 @@
       "version": "v1.7.1",
       "category": "Networking & Servers",
       "last_update": "2026-11-27",
-      "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1"
+      "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1",
+      "icon_key": "payload-zftpd"
     },
     {
       "id": "ps5-fpkg-restore",
@@ -286,7 +304,8 @@
       "version": "v1.1",
       "category": "Utilities & Tools",
       "last_update": "2026-09-21",
-      "checksum": "f4752448ea03bef0a1fc30b25b31291adb903589309bf32427a41bfd7a18bcc3"
+      "checksum": "f4752448ea03bef0a1fc30b25b31291adb903589309bf32427a41bfd7a18bcc3",
+      "icon_key": "payload-ps5-fpkg-restore"
     },
     {
       "id": "nanodns-drakmor",
@@ -301,7 +320,9 @@
       "version": "0.4",
       "category": "Networking & Servers",
       "last_update": "2026-08-04",
-      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5"
+      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
+      "icon_key": "payload-nanodns-drakmor"
     }
-  ]
+  ],
+  "icons_url": "icons.json"
 }
