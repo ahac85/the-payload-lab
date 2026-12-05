@@ -1,3 +1,4 @@
+import hashlib
 import json
 import os
 import re
@@ -79,9 +80,35 @@ for payload in catalog.get("payloads", []):
         "last_update": published or datetime.now(timezone.utc).date().isoformat(),
         "details_url": release.get("html_url", payload.get("details_url", "")),
     }
-    digest = asset.get("digest")
-    if digest and digest.startswith("sha256:"):
-        updates["checksum"] = digest.split(":", 1)[1]
+    # Recalculate SHA-256 whenever the release asset changes (or the
+    # manifest has no checksum). Verify GitHub's digest too, when supplied.
+    asset_digest = asset.get("digest")
+    expected_digest = (
+        asset_digest.split(":", 1)[1]
+        if asset_digest and asset_digest.startswith("sha256:")
+        else None
+    )
+    asset_changed = (
+        payload.get("version") != tag
+        or payload.get("url") != url
+        or payload.get("filename") != filename
+        or not payload.get("checksum")
+    )
+    if asset_changed:
+        request = urllib.request.Request(
+            url,
+            headers={"User-Agent": "The-Payload-Lab-Updater"},
+        )
+        with urllib.request.urlopen(request, timeout=60) as response:
+            calculated_digest = hashlib.sha256(response.read()).hexdigest()
+        if expected_digest and calculated_digest != expected_digest:
+            raise ValueError(
+                f"SHA-256 mismatch for {payload['id']}: "
+                f"GitHub={expected_digest}, downloaded={calculated_digest}"
+            )
+        updates["checksum"] = calculated_digest
+    elif expected_digest and payload.get("checksum") != expected_digest:
+        updates["checksum"] = expected_digest
 
     for key, value in updates.items():
         if value and payload.get(key) != value:
