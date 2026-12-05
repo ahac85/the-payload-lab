@@ -14,7 +14,8 @@
       "version": "v1.9.4",
       "category": "Game Patches",
       "last_update": "2026-12-04",
-      "checksum": "a1f304f23f776e123e6ab5c24dbfc48d578c7fda5041dd7eba7886d222ca444a"
+      "checksum": "a1f304f23f776e123e6ab5c24dbfc48d578c7fda5041dd7eba7886d222ca444a",
+      "icon_key": "vi-patch-vector"
     },
     {
       "id": "kstuff-ng",
@@ -47,7 +48,8 @@
       "category": "System Tools",
       "last_update": "2026-12-05",
       "checksum": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb",
-      "asset_name": "ps5cleanup_v1.5.elf"
+      "asset_name": "ps5cleanup_v1.5.elf",
+      "icon_key": "ps5-cleanup-vector"
     },
     {
       "id": "ps-patch-system",
@@ -174,7 +176,8 @@
       "version": "1.0.0",
       "category": "Networking & Servers",
       "last_update": "2026-10-09",
-      "checksum": "77a1df19da8c269c4738dd9cffa054ce0a0a3993a8f3d8b3b9a10ea1f22d4d36"
+      "checksum": "77a1df19da8c269c4738dd9cffa054ce0a0a3993a8f3d8b3b9a10ea1f22d4d36",
+      "icon_key": "ps5-tailscale-vector"
     },
     {
       "id": "ps4mount",
@@ -237,7 +240,8 @@
       "version": "v1.2",
       "category": "Account Management",
       "last_update": "2026-09-19",
-      "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a"
+      "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a",
+      "icon_key": "ps5-account-tools-vector"
     },
     {
       "id": "ps5-webkit-autoloader",
@@ -300,7 +304,8 @@
       "version": "v1.1",
       "category": "Utilities & Tools",
       "last_update": "2026-09-21",
-      "checksum": "f4752448ea03bef0a1fc30b25b31291adb903589309bf32427a41bfd7a18bcc3"
+      "checksum": "f4752448ea03bef0a1fc30b25b31291adb903589309bf32427a41bfd7a18bcc3",
+      "icon_key": "ps5-fpkg-restore-vector"
     },
     {
       "id": "nanodns-drakmor",
