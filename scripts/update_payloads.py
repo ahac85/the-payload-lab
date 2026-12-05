@@ -9,7 +9,7 @@ MANIFEST = "payloads.json"
 # Each entry is matched to the exact PS5 ELF asset, not companion files.
 SOURCES = {
     "vi-patch": ("ZiZc3/VI-Patch", "vi-patch.elf"),
-    "kstuff-ng-stable": ("EchoStretch/kstuff-ng", "kstuff.elf"),
+    "kstuff-ng": ("EchoStretch/kstuff-ng", "kstuff.elf"),
     "ps5-cleanup": ("xXBneutzerNameXx/PS5-Cleanup", "ps5cleanup_*.elf"),
     "ps-patch-system": ("illusionyy/ps-patch-system", "patch-bundle-loader-prospero.elf"),
     "ps5upload": ("phantomptr/ps5upload", "ps5upload-*.elf"),
@@ -88,60 +88,6 @@ for payload in catalog.get("payloads", []):
             payload[key] = value
             changed = True
     print(f"{payload['id']}: {tag} -> {filename}")
-
-
-# Kstuff-NG beta channel: track GitHub releases explicitly marked as pre-releases.
-# Keep this separate from the stable updater and the manually pinned v1.02 entry.
-beta_releases = get_json("https://api.github.com/repos/EchoStretch/kstuff-ng/releases?per_page=100")
-beta_release = next(
-    (item for item in beta_releases if item.get("prerelease") and not item.get("draft")),
-    None,
-)
-if beta_release:
-    beta_asset = next(
-        (item for item in beta_release.get("assets", []) if item.get("name") == "kstuff.elf"),
-        None,
-    )
-    beta_digest = (beta_asset or {}).get("digest", "")
-    if beta_asset and beta_digest.startswith("sha256:"):
-        tag = beta_release["tag_name"]
-        filename = beta_asset["name"]
-        published = (beta_release.get("published_at") or beta_release.get("created_at") or "")[:10]
-        beta_updates = {
-            "id": "kstuff-ng-beta",
-            "name": "Kstuff-NG (Beta)",
-            "filename": filename,
-            "asset_name": filename,
-            "url": beta_asset["browser_download_url"],
-            "source": "https://github.com/EchoStretch/kstuff-ng",
-            "details_url": beta_release.get("html_url", ""),
-            "author": "EchoStretch",
-            "description": "PS5 Kstuff-NG beta-channel payload. Automatically tracks the newest GitHub release marked as a pre-release.",
-            "version": tag,
-            "category": "System",
-            "last_update": published or datetime.now(timezone.utc).date().isoformat(),
-            "checksum": beta_digest.split(":", 1)[1],
-            "release_channel": "beta",
-        }
-        beta_entry = next(
-            (item for item in catalog.get("payloads", []) if item.get("id") == "kstuff-ng-beta"),
-            None,
-        )
-        if beta_entry is None:
-            catalog.setdefault("payloads", []).append(beta_updates)
-            changed = True
-        else:
-            for key, value in beta_updates.items():
-                if beta_entry.get(key) != value:
-                    beta_entry[key] = value
-                    changed = True
-        print(f"kstuff-ng-beta: {tag} -> {filename}")
-    elif beta_asset:
-        print(f"Kstuff-NG beta {beta_release.get('tag_name')} has no GitHub SHA-256 digest; leaving beta entry unchanged")
-    else:
-        print(f"No matching ELF asset for Kstuff-NG beta {beta_release.get('tag_name')}; leaving beta entry unchanged")
-else:
-    print("No Kstuff-NG GitHub pre-release found; beta entry will be added when one is published.")
 
 if changed:
     with open(MANIFEST, "w", encoding="utf-8") as handle:
