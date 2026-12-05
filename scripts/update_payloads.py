@@ -27,6 +27,7 @@ SOURCES = {
     "ps5-web-file-manager": ("owendswang/ps5-web-file-manager", "web-file-mgr-v*.elf"),
     "ps5-account-tools": ("MangoScango/ps5-account-tools", "ps5-account-tools-v*.elf"),
     "shadowmountplus": ("drakmor/ShadowMountPlus", "shadowmountplus.elf"),
+    "nanodns": ("drakmor/nanoDNS", "nanodns.elf"),
 }
 
 def get_json(url):
@@ -67,6 +68,12 @@ for payload in catalog.get("payloads", []):
         continue
 
     tag = release["tag_name"]
+    # Preserve the selected mirror build for the current nanoDNS version.
+    # Switch to Drakmor's permanent release asset only when a new version is published.
+    if payload.get("id") == "nanodns" and tag == payload.get("version"):
+        print(f"Keeping selected nanoDNS {tag} mirror build; no newer Drakmor release")
+        continue
+
     url = asset["browser_download_url"]
     filename = asset["name"]
     published = (release.get("published_at") or release.get("created_at") or "")[:10]
