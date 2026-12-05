@@ -47,8 +47,7 @@
       "category": "System Tools",
       "last_update": "2026-12-05",
       "checksum": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb",
-      "asset_name": "ps5cleanup_v1.5.elf",
-      "icon_key": "4197be645a9158ee75c3f4f4541b7581eb02136a8cb1d82e93166065ab083def"
+      "asset_name": "ps5cleanup_v1.5.elf"
     },
     {
       "id": "ps-patch-system",
@@ -174,8 +173,7 @@
       "version": "1.0.0",
       "category": "Networking & Servers",
       "last_update": "2026-10-09",
-      "checksum": "77a1df19da8c269c4738dd9cffa054ce0a0a3993a8f3d8b3b9a10ea1f22d4d36",
-      "icon_key": "935d4a6d356043be7c5417f0dd398ba7a85c9d8a4e58e600b5626215615d2037"
+      "checksum": "77a1df19da8c269c4738dd9cffa054ce0a0a3993a8f3d8b3b9a10ea1f22d4d36"
     },
     {
       "id": "ps4mount",
@@ -238,8 +236,7 @@
       "version": "v1.2",
       "category": "Account Management",
       "last_update": "2026-09-19",
-      "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a",
-      "icon_key": "b0591ca6e45a5583d4153495b1ba6c546444b4692570dd28161f2fb9d918743d"
+      "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a"
     },
     {
       "id": "ps5-webkit-autoloader",
@@ -302,8 +299,7 @@
       "version": "v1.1",
       "category": "Utilities & Tools",
       "last_update": "2026-09-21",
-      "checksum": "f4752448ea03bef0a1fc30b25b31291adb903589309bf32427a41bfd7a18bcc3",
-      "icon_key": "6bee2305bf86ed81795da96a290a4e1d01e234193599b1c6e630d572fa67aeb5"
+      "checksum": "f4752448ea03bef0a1fc30b25b31291adb903589309bf32427a41bfd7a18bcc3"
     },
     {
       "id": "nanodns-drakmor",
