@@ -124,21 +124,6 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd"
     },
     {
-      "id": "nanodns",
-      "name": "nanoDNS (itsPLK mirror)",
-      "filename": "nanoDNS_0.4.elf",
-      "asset_name": "nanoDNS_0.4.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4.elf",
-      "source": "https://github.com/drakmor/nanoDNS",
-      "details_url": "https://github.com/drakmor/nanoDNS/releases/tag/0.4",
-      "author": "itsPLK mirror",
-      "description": "nanoDNS v0.4 ELF distributed through the itsPLK PS5 payload mirror; binary provenance has not been independently verified.",
-      "version": "0.4",
-      "category": "Networking & Servers",
-      "last_update": "2026-08-04",
-      "checksum": "dcb845f3570771275b22b37534bf924a7f8ae219fb91ef00c6bccab85d1c2420"
-    },
-    {
       "id": "nanodns-drakmor",
       "name": "nanoDNS (Drakmor official)",
       "filename": "nanodns.elf",
