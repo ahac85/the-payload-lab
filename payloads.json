@@ -287,6 +287,21 @@
       "category": "Utilities & Tools",
       "last_update": "2026-09-21",
       "checksum": "f4752448ea03bef0a1fc30b25b31291adb903589309bf32427a41bfd7a18bcc3"
+    },
+    {
+      "id": "nanodns-drakmor",
+      "name": "nanoDNS",
+      "filename": "nanodns.elf",
+      "asset_name": "nanodns.elf",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
+      "source": "https://github.com/drakmor/nanoDNS",
+      "details_url": "https://github.com/drakmor/nanoDNS/releases/tag/0.4",
+      "author": "drakmor",
+      "description": "PS5 DNS proxy server with IPv4 and IPv6 support, configurable upstream resolvers and domain overrides.",
+      "version": "0.4",
+      "category": "Networking & Servers",
+      "last_update": "2026-08-04",
+      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5"
     }
   ]
 }
