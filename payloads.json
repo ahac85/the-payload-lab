@@ -124,21 +124,6 @@
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd"
     },
     {
-      "id": "nanodns-drakmor",
-      "name": "nanoDNS",
-      "filename": "nanodns.elf",
-      "asset_name": "nanodns.elf",
-      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
-      "source": "https://github.com/drakmor/nanoDNS",
-      "details_url": "https://github.com/drakmor/nanoDNS/releases/tag/0.4",
-      "author": "drakmor",
-      "description": "Official Drakmor nanoDNS v0.4 PS5 payload.",
-      "version": "0.4",
-      "category": "Networking & Servers",
-      "last_update": "2026-08-04",
-      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5"
-    },
-    {
       "id": "ps5-dump-forge",
       "name": "PS5 Dump Forge",
       "filename": "ps5-dump-forge-0.6.1-ps5.elf",
