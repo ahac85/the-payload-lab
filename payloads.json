@@ -126,17 +126,17 @@
     {
       "id": "nanodns",
       "name": "nanoDNS (Drakmor)",
-      "filename": "nanodns.elf",
-      "asset_name": "nanodns.elf",
-      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
+      "filename": "nanoDNS_0.4.elf",
+      "asset_name": "nanoDNS_0.4.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4.elf",
       "source": "https://github.com/drakmor/nanoDNS",
       "details_url": "https://github.com/drakmor/nanoDNS/releases/tag/0.4",
       "author": "drakmor",
-      "description": "Original PS4/PS5 DNS proxy payload by Drakmor, with configurable local DNS overrides, upstream resolvers, exceptions and query logging.",
+      "description": "Original Drakmor nanoDNS v0.4 PS5 payload, served from the itsPLK payload mirror.",
       "version": "0.4",
       "category": "Networking & Servers",
       "last_update": "2026-08-04",
-      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5"
+      "checksum": "dcb845f3570771275b22b37534bf924a7f8ae219fb91ef00c6bccab85d1c2420"
     },
     {
       "id": "ps5-dump-forge",
