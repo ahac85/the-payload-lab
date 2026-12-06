@@ -322,6 +322,22 @@
       "last_update": "2026-08-04",
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
+    },
+    {
+      "id": "onionhen",
+      "name": "OnionHEN",
+      "filename": "OnionHEN.elf",
+      "asset_name": "OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
+      "source": "https://github.com/aydencharles/onionHEN",
+      "details_url": "https://github.com/aydencharles/onionHEN/releases/tag/v1.0.0-beta2",
+      "author": "aydencharles",
+      "description": "PS5 homebrew enabler and Toolbox with payload management, cheats, XML game patches, an in-game overlay and plugin support.",
+      "version": "v1.0.0-beta2",
+      "category": "System & Jailbreak",
+      "last_update": "2026-12-03",
+      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
+      "icon_key": "onionhen-project-icon"
     }
   ],
   "icons_url": "icons.json"
