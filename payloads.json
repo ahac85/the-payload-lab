@@ -367,7 +367,8 @@
       "version": "v1.5.0",
       "category": "Utilities & Tools",
       "last_update": "2026-12-14",
-      "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf"
+      "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
+      "icon_key": "hearbridge-project-icon"
     }
   ],
   "icons_url": "icons.json"
