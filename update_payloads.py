@@ -20,11 +20,20 @@ def get_latest_release(repo_url, asset_name=None, asset_prefix=None, asset_suffi
         return None, None
 
     owner, repo = parts[0], parts[1].removesuffix(".git")
-    api = f"https://api.github.com/repos/{owner}/{repo}/releases?per_page=100"
+    host = urlparse(repo_url).netloc.lower()
+    if host == "github.com":
+        api = f"https://api.github.com/repos/{owner}/{repo}/releases?per_page=100"
+        accept = "application/vnd.github+json"
+    else:
+        # Gitea-compatible release API. This keeps non-GitHub catalog entries
+        # from being sent to api.github.com and supports their future releases.
+        api = f"https://{host}/api/v1/repos/{owner}/{repo}/releases?limit=50"
+        accept = "application/json"
+
     request = urllib.request.Request(
         api,
         headers={
-            "Accept": "application/vnd.github+json",
+            "Accept": accept,
             "User-Agent": "Payload-Lab-Updater"
         }
     )
@@ -95,6 +104,9 @@ def main():
             new_date = release["published_at"][:10]
             new_asset_name = asset["name"]
             new_url = asset["browser_download_url"]
+            digest = asset.get("digest") or asset.get("sha256")
+            if digest and digest.lower().startswith("sha256:"):
+                digest = digest.split(":", 1)[1]
 
             for key, value in (
                 ("version", new_version),
@@ -105,6 +117,10 @@ def main():
                 if payload.get(key) != value:
                     payload[key] = value
                     changed = True
+
+            if digest and payload.get("checksum") != digest:
+                payload["checksum"] = digest
+                changed = True
 
             if asset_prefix and payload.get("asset_name") is not None:
                 payload.pop("asset_name", None)
