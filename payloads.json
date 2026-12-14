@@ -369,6 +369,20 @@
       "last_update": "2026-12-14",
       "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
       "icon_key": "hearbridge-project-icon"
+    },
+    {
+      "id": "prospero-receiver",
+      "name": "Prospero Receiver",
+      "filename": "prospero-receiver-payload-0.57.elf",
+      "asset_name": "prospero-receiver-payload-0.57.elf",
+      "url": "https://gitea.com/Sloppysteaks/Prospero-Sender-Ultra/releases/download/v0.57/prospero-receiver-payload-0.57.elf",
+      "source": "https://gitea.com/Sloppysteaks/Prospero-Sender-Ultra",
+      "details_url": "https://gitea.com/Sloppysteaks/Prospero-Sender-Ultra/releases/tag/v0.57",
+      "author": "Sloppysteaks",
+      "description": "PS5 ELF receiver for Prospero Sender Ultra; receives file transfers from the companion PC sender.",
+      "version": "v0.57",
+      "category": "Networking & Servers",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     }
   ],
   "icons_url": "icons.json"
