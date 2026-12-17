@@ -383,6 +383,21 @@
       "version": "v0.57",
       "category": "Networking & Servers",
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
+    },
+    {
+      "id": "hush",
+      "name": "Hush",
+      "filename": "hush.elf",
+      "asset_name": "hush.elf",
+      "url": "https://github.com/disco-trooper/hush/releases/download/v1.1.1/hush.elf",
+      "source": "https://github.com/disco-trooper/hush",
+      "details_url": "https://github.com/disco-trooper/hush/releases/tag/v1.1.1",
+      "author": "disco-trooper",
+      "description": "Disables the PS5's continuous recent-gameplay recording by stopping the capture encoder; changes process memory only and is reverted by reboot.",
+      "version": "v1.1.1",
+      "category": "Utilities & Tools",
+      "last_update": "2026-11-03",
+      "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78"
     }
   ],
   "icons_url": "icons.json"
