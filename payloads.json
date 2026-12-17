@@ -397,7 +397,8 @@
       "version": "v1.1.1",
       "category": "Utilities & Tools",
       "last_update": "2026-11-03",
-      "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78"
+      "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
+      "icon_key": "hush-lookalike"
     }
   ],
   "icons_url": "icons.json"
