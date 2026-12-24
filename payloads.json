@@ -413,7 +413,8 @@
       "version": "v1.0.0",
       "category": "System & Jailbreak",
       "last_update": "2026-12-24",
-      "checksum": "9c2fc3cc44196ceef227fe763ede1eeffaf7d94a87c34a6789134e093042387f"
+      "checksum": "9c2fc3cc44196ceef227fe763ede1eeffaf7d94a87c34a6789134e093042387f",
+      "icon_key": "ps5-ddd-bypass-vector"
     }
   ],
   "icons_url": "icons.json"
