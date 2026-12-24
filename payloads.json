@@ -399,6 +399,21 @@
       "last_update": "2026-11-03",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "icon_key": "hush-lookalike"
+    },
+    {
+      "id": "ps5-ddd-bypass",
+      "name": "PS5 DDD Bypass",
+      "filename": "ps5-ddd-bypass.elf",
+      "asset_name": "ps5-ddd-bypass.elf",
+      "url": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases/download/v1.0.0/ps5-ddd-bypass.elf",
+      "source": "https://github.com/Gl0ttis/ps5-ddd-bypass",
+      "details_url": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases/tag/v1.0.0",
+      "author": "Gl0ttis",
+      "description": "Bypasses the detachable disc drive pairing requirement on PS5 firmware 7.00–13.60.",
+      "version": "v1.0.0",
+      "category": "System & Jailbreak",
+      "last_update": "2026-12-24",
+      "checksum": "9c2fc3cc44196ceef227fe763ede1eeffaf7d94a87c34a6789134e093042387f"
     }
   ],
   "icons_url": "icons.json"
